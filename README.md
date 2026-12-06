@@ -93,7 +93,7 @@ Add verified findings here after reviewing the final Python analysis, SQL query 
 - Add automated data validation and a repeatable analysis workflow.
 
 ## Author
-**Khushboo Sharma**
+**Mahima Sharma**
 
 ---
 *This project was created as a practical data analytics project using Python, SQL, and Power BI.*
